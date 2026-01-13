@@ -25,6 +25,6 @@ Moreover, a short demo can be found [here](http://quasylab.unicam.it/stark/).
 
 ## The STARK team
 
-[Valentina Castiglioni](https://sites.google.com/view/valentinacastiglioni/home), [Michele Loreti](https://micheleloreti.com/), [Simone Tini](https://disat.uninsubria.it/~simone.tini/)
+[Valentina Castiglioni](https://sites.google.com/view/valentinacastiglioni/home), [Michele Loreti](https://micheleloreti.com/), [Simone Tini](https://sites.google.com/view/simone-tini)
 
 If you want to know more about STARK, have some questions, or run into a bug, please contact us at thestarktool@gmail.com
