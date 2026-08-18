@@ -11,11 +11,7 @@ Specifically, robustness is a measure of the capability of the system to tolerat
 We have introduced STARK, in this setting, to model and analyse the behaviour of dynamical systems interacting with an unpredictable environment.
 STARK differs from well-known tools for (statistical) model checking and formal verification, like HyTECH, mCRL2, PRISM, Storm, UPPAAL, etc., for its purely data-driven model of behaviour and the possibility to include uncertainty in the specification and verification of requirements on behaviour.
 
-The core of STARK is constituted by the [_evolution sequence model_](https://doi.org/10.46298/lmcs-19%283:2%292023) for the representation of systems behaviour, and two temporal logics for the specification and verification of requirements: [_Robustness Temporal Logic_](https://arxiv.org/abs/2212.11158) (_RobTL_) and _Distribution Temporal Logic_ (_DisTL_).
-
-In the bibliographical references reported at the end of this page, we have argued that, using the evolution sequence model, the study of robustness boils down to being able to measure both, the effect of **perturbations** on the behaviour of a given system, and the capability of a (perturbed) system to fulfil its original tasks.
-To this end, we make use of a **distance over distributions on data states**, measuring their differences with respect to a given target, and then we exploit the operators of RobTL to analyse the evolution of this distance on the evolution sequences, while possibly taking into consideration _different objectives and perturbations in time_.
-
+The core of STARK is constituted by the [_evolution sequence model_](https://doi.org/10.46298/lmcs-19%283:2%292023) for the representation of systems behaviour, and two temporal logics for the specification and verification of requirements: [_Robustness Temporal Logic_](https://doi.org/10.4230/LIPIcs.CONCUR.2024.15) (_RobTL_) and [_Distribution Temporal Logic_](https://ceur-ws.org/Vol-3587/4168.pdf) (_DisTL_).
 
 
 
@@ -296,11 +292,10 @@ If you want to discover more about the theoretical foundations of STARK, the fol
 
 * [RobTL: Robustness Temporal Logic for CPS](https://doi.org/10.4230/LIPIcs.CONCUR.2024.15), Valentina Castiglioni, Michele Loreti, and Simone Tini, Proceedings of CONCUR 2024, LIPIcs vol. 311, pages 15:1-15:23, [https://doi.org/10.4230/LIPIcs.CONCUR.2024.15](https://doi.org/10.4230/LIPIcs.CONCUR.2024.15), 2024.
 
+* [DisTL: A Temporal Logic for the Analysis of the Expected Behaviour of Cyber-Physical Systems](https://ceur-ws.org/Vol-3587/4168.pdf), Valentina Castiglioni, Michele Loreti and Simone Tini. Proceedings of ICTCS 2023, CEUR Workshop Proceedings vol. 3587, pages 15-30, [https://ceur-ws.org/Vol-3587/4168.pdf](https://ceur-ws.org/Vol-3587/4168.pdf), 2023
+
 * [STARK: A Software Tool for the Analysis of Robustness in the unKnown environment](https://drive.google.com/file/d/1mW1gIQLxNe-er-BmkEnB_7GxSiRXv-Y5/view?usp=share_link), Valentina Castiglioni, Michele Loreti and Simone Tini, Proceedings of COORDINATION 2023, Lecture Notes in Computer Science vol. 13908, pages 115-132, [https://doi.org/10.1007/978-3-031-35361-1_6](https://doi.org/10.1007/978-3-031-35361-1_6), 2023
 
 * [A framework to measure the robustness of programs in the unpredictable environment](https://arxiv.org/abs/2111.15319), Valentina Castiglioni, Michele Loreti and Simone Tini. Logical Methods in Computer Science, vol. 19(3), [https://doi.org/10.46298/lmcs-19(3:2)2023](https://doi.org/10.46298/lmcs-19%283:2%292023), 2023.
-
-
-* [DisTL: A Temporal Logic for the Analysis of the Expected Behaviour of Cyber-Physical Systems](https://ceur-ws.org/Vol-3587/4168.pdf), Valentina Castiglioni, Michele Loreti and Simone Tini. Proceedings of ICTCS 2023, CEUR Workshop Proceedings vol. 3587, pages 15-30, [https://ceur-ws.org/Vol-3587/4168.pdf](https://ceur-ws.org/Vol-3587/4168.pdf), 2023
 
 * [How Adaptive and Reliable is your Program?](https://drive.google.com/file/d/1Lt45b-Oz2NjBbDlF55v3jpVUoKMTnMDQ/view?usp=sharing), Valentina Castiglioni, Michele Loreti and Simone Tini, Proceedings of FORTE 2021, Lecture Notes in Computer Science vol. 12719, pages 60-79, [https://doi.org/10.1007/978-3-030-78089-0_4](https://doi.org/10.1007/978-3-030-78089-0_4), 2021
